@@ -1,0 +1,7 @@
+{
+  "name": "ion-modal-sheet-a11y",
+  "integrations": {
+    "capacitor": {}
+  },
+  "type": "angular-standalone"
+}
